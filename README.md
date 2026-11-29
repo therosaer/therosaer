@@ -2,7 +2,7 @@
   <a href="#-music"><img src="https://img.shields.io/badge/Music-3-1DB954?style=flat-square&logo=applemusic&logoColor=white&labelColor=0B0D12" alt="Music"></a>
   <a href="#-apps"><img src="https://img.shields.io/badge/Apps-2-3DDC84?style=flat-square&logo=apple&logoColor=white&labelColor=0B0D12" alt="Apps"></a>
   <a href="#-mcp"><img src="https://img.shields.io/badge/MCP-1-7B5CD6?style=flat-square&logo=anthropic&logoColor=white&labelColor=0B0D12" alt="MCP"></a>
-  <a href="#-other"><img src="https://img.shields.io/badge/Other-3-6E7681?style=flat-square&logo=github&logoColor=white&labelColor=0B0D12" alt="Other"></a>
+  <a href="#-other"><img src="https://img.shields.io/badge/Other-4-6E7681?style=flat-square&logo=github&logoColor=white&labelColor=0B0D12" alt="Other"></a>
 </p>
 
 ## 🎵 Music
@@ -39,3 +39,6 @@
 
 **[LongerLK4-AlfawiseU30_Marlin2.X](https://github.com/therosaer/LongerLK4-AlfawiseU30_Marlin2.X)** — Marlin 2.x firmware support for the Alfawise U30 / Longer LK4 3D printers.
 <br>![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Marlin](https://img.shields.io/badge/Marlin-2.x-1F6FEB?style=flat-square)
+
+**[Unbricking a Xiaomi Mi Box S 2nd gen (MDZ-28-AA)](https://gist.github.com/therosaer/c455356a9f88bc40ca5870d1d7061545)** — A field report on recovering a bricked Mi Box S over USB and installing LineageOS 24.0.
+<br>![Gist](https://img.shields.io/badge/gist-6E7681?style=flat-square&logo=github&logoColor=white) ![Android TV](https://img.shields.io/badge/Android%20TV-3DDC84?style=flat-square&logo=android&logoColor=white) ![LineageOS](https://img.shields.io/badge/LineageOS-167C80?style=flat-square&logo=lineageos&logoColor=white)
