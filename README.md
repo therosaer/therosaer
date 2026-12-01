@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#-music"><img src="https://img.shields.io/badge/Music-3-1DB954?style=flat-square&logo=applemusic&logoColor=white&labelColor=0B0D12" alt="Music"></a>
-  <a href="#-apps"><img src="https://img.shields.io/badge/Apps-2-3DDC84?style=flat-square&logo=apple&logoColor=white&labelColor=0B0D12" alt="Apps"></a>
+  <a href="#-apps"><img src="https://img.shields.io/badge/Apps-3-3DDC84?style=flat-square&logo=apple&logoColor=white&labelColor=0B0D12" alt="Apps"></a>
   <a href="#-mcp"><img src="https://img.shields.io/badge/MCP-1-7B5CD6?style=flat-square&logo=anthropic&logoColor=white&labelColor=0B0D12" alt="MCP"></a>
   <a href="#-other"><img src="https://img.shields.io/badge/Other-4-6E7681?style=flat-square&logo=github&logoColor=white&labelColor=0B0D12" alt="Other"></a>
 </p>
@@ -23,6 +23,9 @@
 
 **[ente-auth-watch-poc](https://github.com/therosaer/ente-auth-watch-poc)** — Proof of concept for Ente Auth on Apple Watch.
 <br>![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![watchOS](https://img.shields.io/badge/watchOS-000000?style=flat-square&logo=apple&logoColor=white)
+
+**[StremTV](https://github.com/therosaer/StremTV)** — A native Android TV client for your Stremio account, with built-in torrent streaming, addon subtitles and a remote-first interface.
+<br>![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android TV](https://img.shields.io/badge/Android%20TV-3DDC84?style=flat-square&logo=android&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
 ## 🤖 MCP
 
